@@ -1,0 +1,17 @@
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Persistance.deps.json
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Persistance.dll
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Persistance.pdb
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Domain.dll
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Infrastructure.dll
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Domain.pdb
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\bin\Debug\net8.0\Ecommerce.Infrastructure.pdb
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.csproj.AssemblyReference.cache
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.AssemblyInfoInputs.cache
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.AssemblyInfo.cs
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.csproj.CoreCompileInputs.cache
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerc.E0FE0001.Up2Date
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.dll
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\refint\Ecommerce.Persistance.dll
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.pdb
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\ref\Ecommerce.Persistance.dll
